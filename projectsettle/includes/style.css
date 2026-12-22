@@ -1,0 +1,110 @@
+/* main body*/
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #763FDD;
+  color: #333;
+}
+
+/* Header & navigasi */
+header {
+  background-color: #22124F;
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+}
+
+nav a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+}
+
+/* mid */
+main {
+  padding: 30px;
+  max-width: 800px;
+  margin: auto;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+  background-color: #22124F;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  margin-top: 30px;
+  color: #fff;
+}
+
+/* --- Login Form --- */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.login-form {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.15);
+  width: 500%;
+  max-width: 600px;
+  text-align: center;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.login-form button {
+  width: 100%;
+}
+
+/* --- Button Gym --- */
+.btn-gym {
+  background: linear-gradient(135deg, #5D2EDD, #8B4DFF);
+  color: white;
+  font-weight: bold;
+  padding: 12px 30px;
+  font-size: 16px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+.btn-gym:hover {
+  background: linear-gradient(135deg, #6933E3, #A670FF);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+}
+
+.center-table {
+    margin-left: auto;
+    margin-right: auto;
+    border-collapse: collapse; 
+    width: 100%; 
+    text-align: center;
+    font-size: 18px; 
+}
+
+.center-table td {
+    padding: 12px; 
+    border: 1px solid #ddd;
+}
+
+.center-table th {
+    background-color: #f2f2f2;
+}
